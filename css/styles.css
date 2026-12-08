@@ -1,5 +1,5 @@
 :root{--bg:#0a0a0a;--fg:#fff;--mut:#9a9a9a;--line:#2a2a2a;--alt:#111}
-body.claro{--bg:#fff;--fg:#0a0a0a;--mut:#666;--line:#ddd;--alt:#f3f3f3}
+body.claro{--bg:#dcdcdc;--fg:#0a0a0a;--mut:#4a4a4a;--line:#a8a8a8;--alt:#cdcdcd}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--fg);font-family:'Helvetica Neue',Arial,sans-serif;transition:background .5s,color .5s;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
@@ -13,7 +13,7 @@ a{color:inherit;text-decoration:none}
 .nav-blend a:hover::after{width:100%}
 .navbar-brand{font-size:1.5rem}
 .btn-tema{background:none;border:1px solid #fff;color:#fff;border-radius:50%;width:34px;height:34px;line-height:1}
-.hero{min-height:100vh;padding-top:90px}
+.hero{min-height:88vh;padding-top:90px;padding-bottom:1rem}
 .eyebrow{text-transform:uppercase;letter-spacing:.25em;font-size:.8rem;color:var(--mut)}
 .titulo{font-weight:900;font-size:clamp(3rem,9vw,7.5rem);line-height:.95;letter-spacing:-.04em}
 .outline{-webkit-text-stroke:2px var(--fg);color:transparent;transition:color .4s}
@@ -33,11 +33,12 @@ a{color:inherit;text-decoration:none}
 .sello{position:absolute;right:-30px;bottom:-30px;width:120px;height:120px;background:var(--fg);color:var(--bg);border-radius:50%;animation:giro 14s linear infinite}
 .sello text{font-size:10.5px;letter-spacing:2px;font-weight:700;fill:var(--bg)}
 @keyframes giro{to{transform:rotate(360deg)}}
-.marquee{overflow:hidden;background:var(--fg);color:var(--bg);padding:1rem 0;transform:rotate(-1.2deg);margin:2rem -2%}
+.marquee{overflow:hidden;background:var(--fg);color:var(--bg);padding:1rem 0;transform:rotate(-1.2deg);margin:1rem -2%}
 .track{display:flex;gap:3rem;width:max-content;animation:desliza 25s linear infinite;font-weight:900;font-size:2rem}
 .track span::after{content:" ✦";margin-left:3rem}
 @keyframes desliza{to{transform:translateX(-50%)}}
-.seccion{padding:7rem 0}
+.seccion{padding:4.5rem 0}
+@media(max-width:767px){.seccion{padding:3.5rem 0}}
 .alt{background:var(--alt)}
 .h-sec{font-weight:900;font-size:clamp(2.2rem,5vw,4rem);letter-spacing:-.03em}
 .h-sec small{display:block;font-size:.9rem;color:var(--mut);letter-spacing:.2em;margin-bottom:.5rem}
@@ -57,16 +58,24 @@ a{color:inherit;text-decoration:none}
 .pills{display:flex;flex-wrap:wrap;gap:.5rem}
 .pills span{border:1px solid var(--line);border-radius:50px;padding:.4rem 1rem;font-size:.85rem;transition:.3s}
 .pills span:hover{background:var(--fg);color:var(--bg)}
-.proyecto{display:block;border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-top:2.5rem;transition:.4s}
+.proyecto{display:block;border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-top:2rem;transition:.4s}
 .proyecto:hover{border-color:var(--fg)}
 .img-box{overflow:hidden;background:#000}
 .img-box img{width:100%;display:block;filter:grayscale(1);transition:filter .6s,transform .8s}
 .proyecto:hover .img-box img{filter:grayscale(0);transform:scale(1.06)}
 .num{color:var(--mut);font-size:.9rem}
 .proyecto h3{font-weight:900;font-size:2.2rem;letter-spacing:-.02em}
-.visitar{display:inline-block;margin-top:1.5rem;font-weight:700;border-bottom:2px solid var(--fg)}
+.acciones{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.5rem}
+.acciones .btn{padding:.6rem 1.3rem;font-size:.9rem}
 .gigante{font-weight:900;font-size:clamp(3.5rem,14vw,12rem);letter-spacing:-.05em;line-height:1;-webkit-text-stroke:2px var(--fg);color:transparent;transition:color .4s}
 .gigante:hover{color:var(--fg)}
 .gigante span{color:var(--fg)}
 .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
 .reveal.visible{opacity:1;transform:none}
+
+/* Firma personal */
+.firma{display:inline-flex;flex-direction:column;line-height:1;padding:0}
+.firma-txt{font-family:'Mr Dafoe','Brush Script MT',cursive;font-size:2.1rem;font-weight:400;transform:rotate(-4deg);display:inline-block}
+.firma-trazo{width:100%;height:10px;margin-top:-2px}
+.firma-trazo path{stroke-dasharray:140;stroke-dashoffset:140;animation:trazo 1.6s .4s ease forwards}
+@keyframes trazo{to{stroke-dashoffset:0}}
