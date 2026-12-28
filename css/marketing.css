@@ -1,0 +1,48 @@
+/* Marketing: rojo, negro y blanco en bloques de color */
+:root{--rojo:#d50f25;--acc:#0a0a0a;--acc-fg:#fff;--nav-bg:#0a0a0a;--sw-bg:#d50f25;--sw-fg:#fff}
+body,.rojo{--bg:var(--rojo);--fg:#fff;--mut:#ffe1e4;--line:#f0808b;--card:#bd0a1e}
+.negro{--bg:#0a0a0a;--fg:#fff;--mut:#b5b5b5;--line:#383838;--card:#151515;--acc:#fff}
+.blanco{--bg:#fff;--fg:#0a0a0a;--mut:#4d4d4d;--line:#cfcfcf;--card:#fff}
+/* Botón de invertir: el rojo pasa a blanco y el blanco a rojo */
+.claro,.claro .rojo{--bg:#fff;--fg:var(--rojo);--mut:#4d4d4d;--line:#eba0a8;--card:#fff}
+.claro .blanco{--bg:var(--rojo);--fg:#fff;--mut:#ffe1e4;--line:#f0808b;--card:#bd0a1e}
+.cursor{mix-blend-mode:normal;background:#fff;border:2px solid #0a0a0a}
+.cursor.grande{background:transparent;width:46px;height:46px}
+
+/* Más atrevido: titulares enormes en mayúsculas y piezas torcidas */
+.titulo{font-size:clamp(3.4rem,10.2vw,8.6rem);line-height:.84;letter-spacing:-.055em}
+.h-sec{text-transform:uppercase;font-size:clamp(2.4rem,6.6vw,5.6rem);line-height:.98;letter-spacing:-.05em}
+@media(min-width:901px){.hero .wrap{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
+.ficha{background:#0a0a0a;color:#fff;border:0;transform:rotate(2.5deg);transition:transform .4s;--mut:#b5b5b5}
+.ficha:hover{transform:none}
+.ficha>img{border-radius:14px}
+.sello{background:#fff}.sello text{fill:var(--rojo)}.sello::after{color:var(--rojo)}
+.marquee{background:#0a0a0a;color:#fff;transform:rotate(1.6deg) scale(1.03);position:relative;z-index:1}
+.caja,.lado,.proyecto,.chat,.preguntas button,.pedidos a{border-radius:6px}
+.blanco .caja,.blanco .proyecto{border:2px solid #0a0a0a}
+.blanco .sobre:hover{background:var(--rojo);color:#fff;transform:rotate(-1.2deg)}
+.negro .preguntas button[aria-selected=true],.negro .globo.yo{background:var(--rojo);color:#fff}
+.negro .pedidos a:hover{background:var(--rojo);color:#fff}
+.lado.a{background:#fff;color:#0a0a0a;border:0;--fg:#0a0a0a;--bg:#fff}
+.lado.b{background:#0a0a0a;color:#fff;border:0;--fg:#fff;--bg:#0a0a0a}
+.lado li::before,.blanco .hechos li::before{color:var(--rojo)}
+.lado.b li::before{color:#fff}
+.claro .lado.a{background:var(--rojo);color:#fff;--fg:#fff;--bg:var(--rojo)}
+.claro .lado.a li::before,.claro .blanco .hechos li::before{color:#fff}
+.claro .blanco .caja,.claro .blanco .proyecto{border-color:#fff}
+.claro .blanco .sobre:hover{background:#0a0a0a}
+/* La puerta al otro portafolio ya enseña su blanco y negro */
+.otra{--bg:#0a0a0a;--fg:#fff}
+
+/* Crecimiento de KNX Supply */
+.crece{display:grid;gap:.7rem;margin:1.2rem 0}
+.crece div{background:var(--fg);color:var(--bg);padding:.7rem 1rem;font-weight:800;font-size:1.5rem;line-height:1.1;display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.crece span{font-size:.92rem;font-weight:400}
+.crece .antes{width:59.1%}
+.crece .despues{background:var(--rojo);color:#fff}
+.cifra{font-size:clamp(3.4rem,8vw,6rem);font-weight:900;letter-spacing:-.06em;line-height:.9}
+.claro .crece .despues{background:#0a0a0a}
+.post{border:1px solid var(--line);padding:1.4rem;min-height:11.5rem}
+.post b{display:block;font-size:1.5rem;line-height:1.15;letter-spacing:-.02em;margin-bottom:.6rem}
+.sin-foto{display:grid;place-content:center;padding:2.5rem;background:var(--rojo)!important;color:#fff;font-weight:900;font-size:clamp(2.2rem,5.4vw,4.4rem);line-height:.88;letter-spacing:-.05em;text-transform:uppercase}
+.claro .sin-foto{background:#0a0a0a!important}

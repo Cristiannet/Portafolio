@@ -1,0 +1,15 @@
+/* Programador: blanco y negro */
+.alt{--bg:#111;--card:#0a0a0a}
+.claro{--bg:#dcdcdc;--fg:#0a0a0a;--mut:#444;--line:#a8a8a8;--card:#e8e8e8;--acc:#0a0a0a;--acc-fg:#fff}
+.claro .alt{--bg:#cdcdcd;--card:#dcdcdc}
+.lado.b{background:var(--fg);color:var(--bg);--fg:#0a0a0a;--bg:#fff}
+.lado.b{background:#fff;color:#0a0a0a}
+.claro .lado.b{background:#0a0a0a;color:#fff;--fg:#fff;--bg:#0a0a0a}
+/* La puerta al otro portafolio ya enseña su color */
+.otra{--bg:#d50f25;--fg:#fff;--line:#fff}
+
+/* Editor de newsletter */
+.editor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:1.3rem}
+.editor textarea{border:0;margin:0;resize:none;height:25rem;padding:1.2rem;background:#000;color:#f2f2f2;font:.86rem/1.65 Menlo,Consolas,monospace;border-radius:0;white-space:pre;overflow:auto}
+.editor iframe{border:0;width:100%;height:25rem;background:#fff}
+@media(max-width:900px){.editor{grid-template-columns:minmax(0,1fr)}.editor textarea{height:17rem}}

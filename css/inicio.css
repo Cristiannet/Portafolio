@@ -1,0 +1,37 @@
+/* Selector: dos mitades, una persona */
+html,body{height:100%}
+body{background:#0a0a0a}
+.elige{position:relative;display:flex;min-height:100vh;min-height:100svh;overflow:hidden}
+.mitad{position:relative;flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;padding:7rem clamp(1.5rem,4vw,4rem) 3rem;color:#fff;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
+.mitad.dev{background:#0a0a0a}
+.mitad.mkt{background:#d50f25;text-align:right;align-items:flex-end}
+.mitad h2{font-weight:900;font-size:clamp(2.3rem,5.6vw,5.4rem);line-height:.9;letter-spacing:-.05em;text-transform:uppercase;margin-bottom:1rem}
+.mitad.dev h2{-webkit-text-stroke:2px #fff;color:transparent;transition:color .4s}
+.mitad.dev:hover h2,.mitad.dev:focus-visible h2{color:#fff}
+.mitad .btn{align-self:flex-start}
+.mitad.mkt .btn{align-self:flex-end}
+.mitad p{max-width:34ch;margin-bottom:1.5rem;line-height:1.5}
+.mitad .btn{--fg:#fff;--bg:#0a0a0a}
+.mitad.mkt .btn{--bg:#d50f25}
+.mitad:hover .btn{background:#fff;color:var(--bg)}
+.mitad:focus-visible{outline-offset:-10px;outline-color:#fff}
+.cabeza{position:absolute;inset:1.6rem 0 auto;z-index:3;text-align:center;color:#fff;pointer-events:none}
+.cabeza .firma-txt{font-size:2.6rem}
+.cabeza h1{font-size:clamp(1.05rem,1.8vw,1.4rem);font-weight:600;line-height:1.35;text-wrap:balance;margin-top:.8rem}
+.retrato{position:absolute;z-index:2;left:50%;top:10.2rem;width:min(27vw,48vh);aspect-ratio:.95;transform:translateX(-50%);border-radius:300px 300px 16px 16px;overflow:hidden;pointer-events:none}
+.retrato img{width:100%;height:100%;object-fit:cover;object-position:50% 0;filter:grayscale(1) contrast(1.15)}
+.retrato::after{content:"";position:absolute;inset:0 0 0 50%;background:#d50f25;mix-blend-mode:multiply}
+@media(hover:hover) and (min-width:801px){.mitad:hover{flex-grow:1.12}}
+@media(max-width:800px){
+  .elige{display:grid;grid-template-rows:1fr auto;min-height:max(100svh,45rem)}
+  .mitad{padding:1.5rem}
+  .mitad.dev{padding-top:9.4rem;padding-bottom:6.4rem;justify-content:flex-start}
+  .mitad.mkt{padding-top:6rem;padding-bottom:2rem}
+  .mitad p{margin-bottom:1rem}
+  .cabeza{inset:1.2rem 1rem auto}
+  .cabeza .firma-txt{font-size:2.1rem}
+  /* La foto cae justo en la unión de los dos colores */
+  .retrato{position:relative;grid-area:2/1;align-self:start;justify-self:center;top:0;left:0;width:160px;aspect-ratio:1;transform:translateY(-50%);border-radius:50%}
+  .mitad.dev{grid-area:1/1}.mitad.mkt{grid-area:2/1}
+  .retrato::after{inset:50% 0 0 0}
+}
