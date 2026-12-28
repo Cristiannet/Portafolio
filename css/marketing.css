@@ -3,7 +3,8 @@
 body,.rojo{--bg:var(--rojo);--fg:#fff;--mut:#ffe1e4;--line:#f0808b;--card:#bd0a1e}
 .negro{--bg:#0a0a0a;--fg:#fff;--mut:#b5b5b5;--line:#383838;--card:#151515;--acc:#fff}
 .blanco{--bg:#fff;--fg:#0a0a0a;--mut:#4d4d4d;--line:#cfcfcf;--card:#fff}
-/* Botón de invertir: el rojo pasa a blanco y el blanco a rojo */
+/* Modo claro (el que se ve al entrar): el rojo pasa a blanco y el blanco a rojo */
+.claro .sello{background:var(--rojo)}.claro .sello text{fill:#fff}.claro .sello::after{color:#fff}
 .claro,.claro .rojo{--bg:#fff;--fg:var(--rojo);--mut:#4d4d4d;--line:#eba0a8;--card:#fff}
 .claro .blanco{--bg:var(--rojo);--fg:#fff;--mut:#ffe1e4;--line:#f0808b;--card:#bd0a1e}
 .cursor{mix-blend-mode:normal;background:#fff;border:2px solid #0a0a0a}
